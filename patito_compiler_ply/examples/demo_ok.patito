@@ -1,0 +1,14 @@
+programa demo;
+var x: entero;
+var y: flotante;
+inicio {
+    x = 0;
+    mientras (x < 3) haz {
+        x = x + 1;
+    }
+    si (x >= 3) {
+        imprime('todo ok');
+    } sino {
+        imprime('algo salio mal');
+    }
+} fin
